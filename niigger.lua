@@ -20,7 +20,7 @@ getgenv().Config = {
     BucksTransfer = {
         Enabled = true,
         PlayerToPay = "ScarletWithOneTee", -- {Username} - Case sensitive.
-        Method = "Mannequin" -- "Mannequin" | "Register".
+        Method = "Register" -- "Mannequin" | "Register".
     },
     PetPen = {
         Enabled = false,
