@@ -1,13 +1,13 @@
 script_key="FDNgOetXsvqULttidyWQVCGimwMQrOKK";
 getgenv().Config = {
-    BabyFarm = false,
+    BabyFarm = true,
     PetFarm = {
-        Enabled = false,
-        HatchEggs = false,
+        Enabled = true,
+        HatchEggs = true,
         EggsSettings = {
-            BuyEggs = false,
-            EggToBuy = "cracked_egg", -- {name | id}.
-            HatchList = {}, -- Eggs to hatch, {} = all eggs, example: {"cracked_egg", "royal_egg"}.
+            BuyEggs = true,
+            EggToBuy = "retired_egg", -- {name | id}.
+            HatchList = {}, -- Eggs to hatch, {} = all eggs, example: {"retired_egg", "royal_egg"}.
             IgnoreList = {} -- Eggs to ignore, example: {"aussie_egg", "farm_egg"}.
         },
         ChangeWhenFullgrown = {
@@ -18,8 +18,8 @@ getgenv().Config = {
     },
     ExcludedTasks = {},
     BucksTransfer = {
-        Enabled = false,
-        PlayerToPay = "None", -- {Username} - Case sensitive.
+        Enabled = true,
+        PlayerToPay = "ScarletWithOneTee", -- {Username} - Case sensitive.
         Method = "Mannequin" -- "Mannequin" | "Register".
     },
     PetPen = {
@@ -32,7 +32,7 @@ getgenv().Config = {
         ReduceGameLoad = true, -- Reduces graphics and optimizes the game, useful for mass farming - {true | false}.
         DisableRendering = false,
         HideGUIs = true,
-        FPS = 0 -- Sets the fps cap to {number} - SET TO 0 IF YOU WANT IT UNCAPPED.
+        FPS = 3 -- Sets the fps cap to {number} - SET TO 0 IF YOU WANT IT UNCAPPED.
     }
 }
 
